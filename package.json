@@ -1,0 +1,9 @@
+{
+  "name": "ocr-space-backend",
+  "version": "1.0.0",
+  "description": "会议纪要图片OCR后端代理（OCR.space）",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "form-data": "^4.0.0"
+  }
+}
